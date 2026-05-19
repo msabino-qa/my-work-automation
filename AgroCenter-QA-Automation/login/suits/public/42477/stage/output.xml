@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-13T10:16:57.385998" rpa="false" schemaversion="5">
+<suite id="s1" name="42477-Testes-Gerais-Login Cvale Qas" source="C:\Users\mark_\Automação_Eaware\Agrocenter\AgroCenter-QA-Automation\AgroCenter-QA-Automation\login\suits\42477\42477-testes-gerais-login_cvale_qas.robot">
+<test id="s1-t1" name="Cenário 1: Persistência de sessão" line="101">
+<kw name="Acessar a página de login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:16:57.554499" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-13T10:16:57.554264" elapsed="1.789865"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-13T10:16:59.344393" elapsed="0.035996"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-13T10:16:59.380596" elapsed="0.000509"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:16:59.382199" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:16:59.381389" elapsed="1.639388"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:01.021401" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-13T10:17:02.049926" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:01.021054" elapsed="1.563239"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:02.584844" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:02.584557" elapsed="1.056739"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-13T10:17:08.642059" level="INFO">Slept 5 seconds.</msg>
+<arg>5 seconds</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-13T10:17:03.641512" elapsed="5.000717"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:08.642466" elapsed="0.000711"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:16:57.553472" elapsed="11.089854"/>
+</kw>
+<kw name="Validar home após primeiro login">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>platforms</arg>
+<arg>10s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-13T10:17:08.644063" elapsed="0.505429"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:10.169240" level="INFO">Current page contains text 'AgroCenter'.</msg>
+<arg>AgroCenter</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-13T10:17:09.149854" elapsed="1.019554"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Página pronta para atualizar</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:10.169637" elapsed="0.000619"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:08.643717" elapsed="1.526682"/>
+</kw>
+<kw name="Refresh da página">
+<kw name="Reload Page" owner="SeleniumLibrary">
+<doc>Simulates user reloading page.</doc>
+<status status="PASS" start="2026-05-13T10:17:10.171028" elapsed="1.067894"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Atualizada a página</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:11.239226" elapsed="0.000620"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>3s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-05-13T10:17:11.240023" elapsed="0.501967"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${TELA_HOME}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-13T10:17:11.742264" elapsed="1.025547"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:13.783237" level="INFO">Current page contains text 'AgroCenter'.</msg>
+<arg>AgroCenter</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-13T10:17:12.768086" elapsed="1.015315"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:10.170725" elapsed="3.612833"/>
+</kw>
+<kw name="Validar Home">
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>3s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-05-13T10:17:13.784403" elapsed="0.501635"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>platforms</arg>
+<arg>10s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-13T10:17:14.286375" elapsed="0.506249"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:15.806683" level="INFO">Current page contains text 'AgroCenter'.</msg>
+<arg>AgroCenter</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-13T10:17:14.792905" elapsed="1.014037"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:13.784088" elapsed="2.023045"/>
+</kw>
+<doc>Verifica se o usuário consegue permanecer na tela de login quando atualizar a página.</doc>
+<tag>Positivo</tag>
+<tag>Regressão</tag>
+<status status="PASS" start="2026-05-13T10:16:57.552270" elapsed="18.255213"/>
+</test>
+<test id="s1-t2" name="Cenário 2: Logout" line="110">
+<kw name="Acessar a página de login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:15.809620" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-13T10:17:15.809327" elapsed="2.251783"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-13T10:17:18.061551" elapsed="0.667845"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-13T10:17:18.729747" elapsed="0.000383"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:18.730662" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:18.730317" elapsed="1.618188"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:20.349163" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-13T10:17:21.387654" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:20.348811" elapsed="1.587668"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:21.937086" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:21.936778" elapsed="1.072305"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-13T10:17:28.010238" level="INFO">Slept 5 seconds.</msg>
+<arg>5 seconds</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-13T10:17:23.009355" elapsed="5.001046"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:28.010631" elapsed="0.000697"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:15.808975" elapsed="12.202484"/>
+</kw>
+<kw name="Encerrar sessão">
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-05-13T10:17:28.012096" elapsed="0.501520"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:28.514453" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[1]/header/button/div/div[1]/div[1]'.</msg>
+<arg>${PERFIL}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:28.513985" elapsed="1.084373"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ENCERRAR_SESSAO}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-13T10:17:29.598624" elapsed="1.021855"/>
+</kw>
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>Meu Perfil</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-13T10:17:30.620752" elapsed="0.512562"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:31.133936" level="INFO">Clicking element 'xpath=//*[@id="demo-customized-menu"]/div[3]/ul/li[3]/p'.</msg>
+<arg>${ENCERRAR_SESSAO}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:31.133606" elapsed="1.066705"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Usuário deslogado com sucesso!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:32.200572" elapsed="0.000775"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:28.011803" elapsed="4.189735"/>
+</kw>
+<kw name="Confirmação de encerramento de sessão">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BOTAO_SAIR}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-13T10:17:32.202199" elapsed="1.018670"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>logout</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-13T10:17:33.221204" elapsed="0.506607"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:33.728535" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div[2]/button[2]'.</msg>
+<arg>${BOTAO_SAIR}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:33.728139" elapsed="1.073281"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Deslogado!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:34.801782" elapsed="0.000819"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:32.201878" elapsed="2.600853"/>
+</kw>
+<kw name="Validar tela de login">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>login</arg>
+<arg>30s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-13T10:17:34.803409" elapsed="0.505839"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:34.803080" elapsed="0.506422"/>
+</kw>
+<doc>Verifica se o usuário é redirecionado para a tela de login quando fizer logout</doc>
+<tag>Logout</tag>
+<status status="PASS" start="2026-05-13T10:17:15.808111" elapsed="19.501852"/>
+</test>
+<test id="s1-t3" name="Cenário 3: Acesso direto sem login" line="118">
+<kw name="Acessar a página de login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:35.312198" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-13T10:17:35.311921" elapsed="2.453063"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-13T10:17:37.765358" elapsed="0.596457"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-13T10:17:38.362173" elapsed="0.000429"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:38.363370" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:38.362881" elapsed="1.609421"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:39.973244" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-13T10:17:41.015880" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:39.972720" elapsed="1.589630"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:41.562937" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-13T10:17:41.562613" elapsed="1.077654"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-13T10:17:47.641703" level="INFO">Slept 5 seconds.</msg>
+<arg>5 seconds</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-13T10:17:42.640596" elapsed="5.001279"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:47.642128" elapsed="0.000737"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:35.311598" elapsed="12.331389"/>
+</kw>
+<kw name="Acessar avicultura direto">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-13T10:17:52.644310" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-13T10:17:47.643681" elapsed="5.000852"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:52.645250" level="INFO">Opening url 'https://qas-agrocenter.cvale.com.br/v3_aviculture'</msg>
+<arg>${URL_AVICULTURA}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-05-13T10:17:52.644868" elapsed="2.340371"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>v3_aviculture</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-13T10:17:54.985590" elapsed="0.598235"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Logado direto no módulo de avicultura</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T10:17:55.584105" elapsed="0.000689"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:47.643388" elapsed="7.941564"/>
+</kw>
+<kw name="Validar tela de avicultura">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>v3_aviculture</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-13T10:17:55.585566" elapsed="0.504717"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-13T10:17:57.107904" level="INFO">Current page contains text 'Home'.</msg>
+<arg>Home</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-13T10:17:56.090556" elapsed="1.017527"/>
+</kw>
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>10s</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-05-13T10:17:57.108317" elapsed="1.504795"/>
+</kw>
+<status status="PASS" start="2026-05-13T10:17:55.585271" elapsed="3.028026"/>
+</kw>
+<doc>Verifica se o usuário é bloqueado quando utiliza um e-mail inválido</doc>
+<tag>Validação</tag>
+<status status="PASS" start="2026-05-13T10:17:35.310784" elapsed="23.302874"/>
+</test>
+<doc>Suites de Testes de Automação - Portal AgroCenter</doc>
+<meta name="Ambiente">QAs C.Vale</meta>
+<meta name="Empresa">E-Aware Technologies</meta>
+<meta name="Executado por">Marcos Sabino</meta>
+<status status="PASS" start="2026-05-13T10:16:57.387619" elapsed="61.226926"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Logout</stat>
+<stat pass="1" fail="0" skip="0">Positivo</stat>
+<stat pass="1" fail="0" skip="0">Regressão</stat>
+<stat pass="1" fail="0" skip="0">Validação</stat>
+</tag>
+<suite>
+<stat name="42477-Testes-Gerais-Login Cvale Qas" id="s1" pass="3" fail="0" skip="0">42477-Testes-Gerais-Login Cvale Qas</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

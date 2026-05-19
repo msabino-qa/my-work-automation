@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-13T09:45:48.696604" rpa="false" schemaversion="5">
+<suite id="s1" name="42477-Testes-Gerais-Login Cvale Prd" source="C:\Users\mark_\Automação_Eaware\Agrocenter\AgroCenter-QA-Automation\AgroCenter-QA-Automation\login\suits\42477\42477-testes-gerais-login_cvale_prd.robot">
+<test id="s1-t1" name="Cenário 1: Persistência de sessão" line="12">
+<kw name="Acessar a página de login" owner="base_variables">
+<kw name="Set Selenium Timeout" owner="SeleniumLibrary">
+<arg>30 seconds</arg>
+<doc>Sets the timeout that is used by various keywords.</doc>
+<status status="PASS" start="2026-05-13T09:45:48.862701" elapsed="0.000214"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-13T09:45:48.863205" level="INFO">Opening browser 'chrome' to base url 'https://prd-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_PRD}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-13T09:45:48.863036" elapsed="1.918348"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-13T09:45:50.781600" elapsed="0.029792"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Executando em PRD C.Vale</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-13T09:45:50.811608" elapsed="0.000592"/>
+</kw>
+<status status="PASS" start="2026-05-13T09:45:48.862011" elapsed="1.950332"/>
+</kw>
+<kw name="Validar home após primeiro login" owner="base_variables">
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<msg time="2026-05-13T09:45:51.554984" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None)': /session/bfd545d7abd794b17dfa9fb12471fe0e/screenshot</msg>
+<errors>
+<msg time="2026-05-13T09:45:51.554984" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'Foi forçado o cancelamento de uma conexão existente pelo host remoto', None, 10054, None)': /session/bfd545d7abd794b17dfa9fb12471fe0e/screenshot</msg>
+<msg time="2026-05-13T09:45:53.606775" level="ERROR">Execution stopped by user.</msg>
+</errors>
+</robot>

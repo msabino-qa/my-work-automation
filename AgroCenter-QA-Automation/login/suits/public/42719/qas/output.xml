@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-12T17:05:17.131680" rpa="false" schemaversion="5">
+<suite id="s1" name="42719-acessos-módulo-carregamento-smartConnect-eaware-qas" source="C:\Users\mark_\Automação_Eaware\Agrocenter\AgroCenter-QA-Automation\AgroCenter-QA-Automation\login\suits\42719\42719-acessos-módulo-carregamento-smartConnect-eaware-qas.robot">
+<test id="s1-t1" name="Cenário 4: Lentidão na resposta do SC" line="41">
+<kw name="Login Agrocenter Eaware QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:17.282571" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.eaware.io/login'.</msg>
+<arg>${URL_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-12T17:05:17.282336" elapsed="1.743961"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-12T17:05:19.026567" elapsed="0.030357"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-12T17:05:19.057203" elapsed="0.000303"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:19.058027" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-12T17:05:19.057624" elapsed="1.680290"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:20.738595" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-12T17:05:21.764737" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-12T17:05:20.738206" elapsed="1.559056"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:22.297810" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-12T17:05:22.297509" elapsed="2.567326"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-12T17:05:24.865105" elapsed="0.000710"/>
+</kw>
+<status status="PASS" start="2026-05-12T17:05:17.281468" elapsed="7.584492"/>
+</kw>
+<kw name="Acessar módulo climático" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-12T17:05:34.867319" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-12T17:05:24.866712" elapsed="10.000772"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:34.868045" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-12T17:05:34.867714" elapsed="2.696741"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-12T17:05:47.565506" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-12T17:05:37.564738" elapsed="10.000924"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:47.566208" level="INFO">Clicking element 'xpath=//*[@id="driver-popover-content"]/div[2]/div[2]/footer/div/button'.</msg>
+<arg>${SKIP_TOUR_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-12T17:05:47.565890" elapsed="1.060756"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${AGROCLIMATE_HOME}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-12T17:05:48.626912" elapsed="1.018988"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:50.659291" level="INFO">Current page contains text 'Home'.</msg>
+<arg>Home</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-12T17:05:49.646163" elapsed="1.013294"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-12T17:05:50.659682" elapsed="0.000550"/>
+</kw>
+<status status="PASS" start="2026-05-12T17:05:24.866370" elapsed="25.793998"/>
+</kw>
+<kw name="Validar Performance de Carregamento do SC" owner="base_variables">
+<kw name="Get Time" owner="BuiltIn">
+<msg time="2026-05-12T17:05:50.661429" level="INFO">${tempo_inicial} = 1778616350</msg>
+<var>${tempo_inicial}</var>
+<arg>epoch</arg>
+<doc>Returns the given time in the requested format.</doc>
+<status status="PASS" start="2026-05-12T17:05:50.661172" elapsed="0.000284"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DATE_UPDATE}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-12T17:05:50.661551" elapsed="1.015166"/>
+</kw>
+<kw name="Get Time" owner="BuiltIn">
+<msg time="2026-05-12T17:05:51.677496" level="INFO">${tempo_final} = 1778616351</msg>
+<var>${tempo_final}</var>
+<arg>epoch</arg>
+<doc>Returns the given time in the requested format.</doc>
+<status status="PASS" start="2026-05-12T17:05:51.676992" elapsed="0.000550"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-05-12T17:05:51.678063" level="INFO">${duracao} = 1</msg>
+<var>${duracao}</var>
+<arg>${tempo_final} - ${tempo_inicial}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-05-12T17:05:51.677681" elapsed="0.000407"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- Tempo de resposta: ${duracao} segundos ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-12T17:05:51.678174" elapsed="0.000513"/>
+</kw>
+<if>
+<branch type="IF" condition="${duracao} &lt;= ${TIME_IDEAL}">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ STATUS: Tempo Ideal (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-12T17:05:51.679132" elapsed="0.000485"/>
+</kw>
+<status status="PASS" start="2026-05-12T17:05:51.678830" elapsed="0.000922"/>
+</branch>
+<branch type="ELSE IF" condition="${duracao} &lt;= ${TIME_ACCETABLE}">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>⚠️ STATUS: Tempo Aceitável (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-12T17:05:51.679986" elapsed="0.000039"/>
+</kw>
+<status status="NOT RUN" start="2026-05-12T17:05:51.679835" elapsed="0.000234"/>
+</branch>
+<branch type="ELSE IF" condition="${duracao} &lt;= ${TIME_EXCEEDED}">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>⚠️ STATUS: Tempo Excedido (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-12T17:05:51.680170" elapsed="0.000020"/>
+</kw>
+<status status="NOT RUN" start="2026-05-12T17:05:51.680102" elapsed="0.000117"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>🚨 STATUS: Excedeu o tempo mínimo de carregamento (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-12T17:05:51.680306" elapsed="0.000019"/>
+</kw>
+<status status="NOT RUN" start="2026-05-12T17:05:51.680244" elapsed="0.000118"/>
+</branch>
+<status status="PASS" start="2026-05-12T17:05:51.678788" elapsed="0.001618"/>
+</if>
+<status status="PASS" start="2026-05-12T17:05:50.660879" elapsed="1.019576"/>
+</kw>
+<kw name="Gerar evidência" owner="base_variables">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-12T17:05:52.349200" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-12T17:05:51.680873" elapsed="0.668481"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-12T17:05:52.349575" elapsed="0.000501"/>
+</kw>
+<status status="PASS" start="2026-05-12T17:05:51.680662" elapsed="0.669539"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-12T17:05:52.350845" elapsed="2.573103"/>
+</kw>
+<status status="PASS" start="2026-05-12T17:05:52.350522" elapsed="2.573587"/>
+</kw>
+<doc>Mede o tempo de resposta e exibe mensagens de performance.</doc>
+<tag>Lentidao</tag>
+<status status="PASS" start="2026-05-12T17:05:17.280314" elapsed="37.644172"/>
+</test>
+<doc>Suites de Testes de Automação - Portal AgroCenter</doc>
+<meta name="Ambiente">QAs Eaware</meta>
+<meta name="Empresa">E-Aware Technologies</meta>
+<meta name="Executado por">Marcos Sabino</meta>
+<status status="PASS" start="2026-05-12T17:05:17.132920" elapsed="37.792541"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Lentidao</stat>
+</tag>
+<suite>
+<stat name="42719-acessos-módulo-carregamento-smartConnect-eaware-qas" id="s1" pass="1" fail="0" skip="0">42719-acessos-módulo-carregamento-smartConnect-eaware-qas</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

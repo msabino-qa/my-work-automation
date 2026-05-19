@@ -1,0 +1,3703 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-18T09:45:56.355499" rpa="false" schemaversion="5">
+<suite id="s1" name="42478-Tela-Home-Dashboards-Filtros Cvale Qas" source="C:\Users\mark_\Automação_Eaware\Agrocenter\AgroCenter-QA-Automation\AgroCenter-QA-Automation\login\suits\42478\42478-tela-home-dashboards-filtros_cvale_qas.robot">
+<test id="s1-t1" name="Cenario 1: Acessar a tela Home" line="12">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:45:56.520256" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:45:56.520041" elapsed="2.144329"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:45:58.664737" elapsed="0.032663"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:45:58.697611" elapsed="0.000239"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:45:58.698349" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:45:58.697979" elapsed="1.726392"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:00.425026" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:46:01.450641" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:46:00.424660" elapsed="1.632273"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:02.057484" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:46:02.057205" elapsed="2.584929"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:04.642357" elapsed="0.000532"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:45:56.519412" elapsed="8.123579"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:46:14.644814" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:46:04.643735" elapsed="10.001396"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:14.645699" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:46:14.645443" elapsed="2.230541"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:46:16.876363" elapsed="0.596237"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:17.472849" elapsed="0.000568"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:04.643375" elapsed="12.830146"/>
+</kw>
+<kw name="Validar Performance de Carregamento do SC" owner="base_variables">
+<kw name="Get Time" owner="BuiltIn">
+<msg time="2026-05-18T09:46:17.477783" level="INFO">${tempo_inicial} = 1779108377</msg>
+<var>${tempo_inicial}</var>
+<arg>epoch</arg>
+<doc>Returns the given time in the requested format.</doc>
+<status status="PASS" start="2026-05-18T09:46:17.477174" elapsed="0.000672"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DATE_UPDATE}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:46:17.478029" elapsed="1.737969"/>
+</kw>
+<kw name="Get Time" owner="BuiltIn">
+<msg time="2026-05-18T09:46:19.217239" level="INFO">${tempo_final} = 1779108379</msg>
+<var>${tempo_final}</var>
+<arg>epoch</arg>
+<doc>Returns the given time in the requested format.</doc>
+<status status="PASS" start="2026-05-18T09:46:19.216411" elapsed="0.000861"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-05-18T09:46:19.217814" level="INFO">${duracao} = 2</msg>
+<var>${duracao}</var>
+<arg>${tempo_final} - ${tempo_inicial}</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-05-18T09:46:19.217396" elapsed="0.000444"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- Tempo de resposta: ${duracao} segundos ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:19.217932" elapsed="0.000461"/>
+</kw>
+<if>
+<branch type="IF" condition="${duracao} &lt;= ${TIME_IDEAL}">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ STATUS: Tempo Ideal (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:19.218975" elapsed="0.000496"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:19.218611" elapsed="0.000949"/>
+</branch>
+<branch type="ELSE IF" condition="${duracao} &lt;= ${TIME_ACCETABLE}">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>⚠️ STATUS: Tempo Aceitável (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:46:19.219845" elapsed="0.000047"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:46:19.219642" elapsed="0.000485"/>
+</branch>
+<branch type="ELSE IF" condition="${duracao} &lt;= ${TIME_EXCEEDED}">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>⚠️ STATUS: Tempo Excedido (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:46:19.220322" elapsed="0.000037"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:46:19.220190" elapsed="0.000224"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>🚨 STATUS: Excedeu o tempo mínimo de carregamento (${duracao}s)</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:46:19.220571" elapsed="0.000034"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:46:19.220459" elapsed="0.000198"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:46:19.218548" elapsed="0.002134"/>
+</if>
+<status status="PASS" start="2026-05-18T09:46:17.476689" elapsed="1.744044"/>
+</kw>
+<kw name="Validar acesso ao módulo climático" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DATE_UPDATE}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:46:19.221180" elapsed="1.014003"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:21.249925" level="INFO">Current page contains text 'Home'.</msg>
+<arg>Home</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-18T09:46:20.235516" elapsed="1.014586"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:22.270074" level="INFO">${texto_da_data} = Última atualização em 18/05/2026
+às 09:45:43</msg>
+<var>${texto_da_data}</var>
+<arg>${DATE_UPDATE}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:46:21.250426" elapsed="1.019770"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>INFO: ${texto_da_data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:22.270401" elapsed="0.000450"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${AGROCLIMATE_HOME}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:46:22.270971" elapsed="1.018427"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:23.957347" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Home_Climatico.png"&gt;&lt;img src="Home_Climatico.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>Home_Climatico.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:46:23.289681" elapsed="0.667783"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User is on the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:23.957632" elapsed="0.000441"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:19.220974" elapsed="4.737229"/>
+</kw>
+<kw name="Acessar URL avicultura C.Vale QAS" owner="base_variables">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:23.959125" level="INFO">Opening url 'https://qas-agrocenter.cvale.com.br/v3_aviculture'</msg>
+<arg>${URL_AVICULTURA_CVALE_QAS}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:46:23.958976" elapsed="2.063805"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>v3_aviculture</arg>
+<arg>10s</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:46:26.023039" elapsed="0.504361"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the URL of Aviculture.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:26.527690" elapsed="0.000581"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:23.958642" elapsed="2.569770"/>
+</kw>
+<kw name="Gerar evidência" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:46:31.530014" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:46:26.529148" elapsed="5.001122"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:32.123129" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Tela_de_login.png"&gt;&lt;img src="Tela_de_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>Tela_de_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:46:31.530541" elapsed="0.592734"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:32.123519" elapsed="0.000598"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:26.528779" elapsed="5.595450"/>
+</kw>
+<kw name="Retornar tela" owner="base_variables">
+<kw name="Go Back" owner="SeleniumLibrary">
+<doc>Simulates the user clicking the back button on their browser.</doc>
+<status status="PASS" start="2026-05-18T09:46:32.124702" elapsed="0.511167"/>
+</kw>
+<kw name="Go Back" owner="SeleniumLibrary">
+<doc>Simulates the user clicking the back button on their browser.</doc>
+<status status="PASS" start="2026-05-18T09:46:32.636191" elapsed="0.937897"/>
+</kw>
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:34.079626" level="INFO">${url_salva} = https://qas-agrocenter.cvale.com.br/climatic/home</msg>
+<var>${url_salva}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2026-05-18T09:46:33.574385" elapsed="0.505312"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>${url_salva}</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:46:34.079926" elapsed="0.505416"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>You return the screen ${url_salva}.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:34.585552" elapsed="0.000562"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:32.124447" elapsed="2.461789"/>
+</kw>
+<kw name="Gerar evidência" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:46:39.587675" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:46:34.586835" elapsed="5.001048"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:40.267973" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Tela_de_login.png"&gt;&lt;img src="Tela_de_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>Tela_de_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:46:39.588154" elapsed="0.679936"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:40.268260" elapsed="0.000458"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:34.586546" elapsed="5.682295"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:46:40.269532" elapsed="2.579237"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:40.269184" elapsed="2.579743"/>
+</kw>
+<doc>SmartConnect disponível e respondendo normalmente (&lt; 2s)</doc>
+<tag>Positivo</tag>
+<status status="PASS" start="2026-05-18T09:45:56.518346" elapsed="46.331172"/>
+</test>
+<test id="s1-t2" name="Cenario 2: Aplicação de filtros" line="25">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:42.851360" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:46:42.851165" elapsed="2.813750"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:46:45.665294" elapsed="0.566231"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:46:46.231834" elapsed="0.000295"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:46.232554" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:46:46.232274" elapsed="1.592704"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:47.825594" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:46:48.857067" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:46:47.825255" elapsed="1.572740"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:46:49.398985" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:46:49.398312" elapsed="2.581053"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:46:51.979643" elapsed="0.000729"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:42.850938" elapsed="9.129604"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:01.981888" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:46:51.981420" elapsed="10.000602"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:01.982470" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:01.982197" elapsed="2.174967"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:47:04.157390" elapsed="0.504379"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:47:04.662039" elapsed="0.000552"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:46:51.981004" elapsed="12.681811"/>
+</kw>
+<kw name="Acessar Filtros" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:04.663574" elapsed="1.031517"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:05.695822" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[1]/button'.</msg>
+<arg>${FILTERS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:05.695403" elapsed="1.093174"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:04.663178" elapsed="2.125586"/>
+</kw>
+<kw name="Filtro Tipo de localidades" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOCATION_TYPE}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:06.789525" elapsed="1.019341"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:07.809713" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[1]/div[1]/div/div/div'.</msg>
+<arg>${LOCATION_TYPE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:07.809259" elapsed="1.092515"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:08.903277" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:08.903455" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:08.903529" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:08.902753" elapsed="0.509704"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:09.613973" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:09.412777" elapsed="0.201375"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:47:08.902554" elapsed="0.711695"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:09.615145" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:09.615227" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:09.615265" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:09.614712" elapsed="0.508112"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:10.323794" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:10.123095" elapsed="0.200857"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:47:09.614524" elapsed="0.709524"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:10.324937" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:10.325040" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:10.325092" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:10.324430" elapsed="0.508518"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:11.034052" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:10.833229" elapsed="0.200984"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-05-18T09:47:10.324263" elapsed="0.710050"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:47:08.902087" elapsed="2.132304"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:11.035150" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:47:11.035254" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:47:11.035305" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:11.034664" elapsed="0.539458"/>
+</kw>
+<arg>${LOCATION_TYPE}</arg>
+<arg>3</arg>
+<status status="PASS" start="2026-05-18T09:47:06.789189" elapsed="4.785121"/>
+</kw>
+<kw name="Filtro Seleção detalhada" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DETAILED_SELECTION}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:11.575262" elapsed="1.017588"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:12.593461" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[1]/div[2]/div/div/div'.</msg>
+<arg>${DETAILED_SELECTION}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:12.593128" elapsed="1.066176"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:13.660576" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:13.660754" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:13.660940" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:13.660077" elapsed="0.509701"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:14.371039" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:14.170055" elapsed="0.201147"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:47:13.659909" elapsed="0.711391"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:14.372137" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:14.372234" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:14.372282" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:14.371675" elapsed="0.508221"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:15.080780" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:14.880178" elapsed="0.200761"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:47:14.371508" elapsed="0.709532"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:47:13.659496" elapsed="1.421631"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:15.081912" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:47:15.082019" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:47:15.082076" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:15.081353" elapsed="0.526255"/>
+</kw>
+<arg>${DETAILED_SELECTION}</arg>
+<arg>2</arg>
+<status status="PASS" start="2026-05-18T09:47:11.574817" elapsed="4.032972"/>
+</kw>
+<kw name="Filtro Status da Estação" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATION_STATUS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:15.609035" elapsed="1.019633"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:16.629275" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[2]/div/div/div/div'.</msg>
+<arg>${STATION_STATUS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:16.628947" elapsed="1.078920"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:17.708979" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:17.709075" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:17.709126" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:17.708540" elapsed="0.508278"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:18.417681" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:18.217095" elapsed="0.200748"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:47:17.708376" elapsed="0.709564"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:47:17.708044" elapsed="0.709972"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:18.418711" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:47:18.418816" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:47:18.418866" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:18.418230" elapsed="0.527985"/>
+</kw>
+<arg>${STATION_STATUS}</arg>
+<arg>1</arg>
+<status status="PASS" start="2026-05-18T09:47:15.608351" elapsed="3.338104"/>
+</kw>
+<kw name="Clicar em Filtrar" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_FILTER}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:18.947446" elapsed="1.017271"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:19.965188" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[1]'.</msg>
+<arg>${BTN_FILTER}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:19.964937" elapsed="2.640699"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User applied filters on Climate Home!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:47:22.606074" elapsed="0.000753"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:18.946955" elapsed="3.659967"/>
+</kw>
+<kw name="Aguardar dados carregarem" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:27.607858" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:22.607423" elapsed="5.000630"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:22.607155" elapsed="5.001074"/>
+</kw>
+<kw name="Validar que os dados foram filtrados" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:30.610535" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:27.609576" elapsed="3.001141"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATUS_OPTIONS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:30.611025" elapsed="1.017761"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${TBL_FILTERS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:31.629134" elapsed="1.018350"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:32.648522" elapsed="1.019127"/>
+</kw>
+<msg time="2026-05-18T09:47:33.667903" level="INFO">${tem_dados} = True</msg>
+<var>${tem_dados}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-18T09:47:32.647880" elapsed="1.020067"/>
+</kw>
+<if>
+<branch type="IF" condition="${tem_dados}">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:34.692489" level="INFO">${dados} = Ativo
+18/05/2026 - 09:31h GOIÁS - NOVA AURORA - C225 NOVA AURORA PR 1 Hora(s) 17.1 ºC 86.0 % 9.3 km/h 0.0 mm</msg>
+<var>${dados}</var>
+<arg>${TABLE_RESULTS}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:33.668446" elapsed="1.024119"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ✅ DADOS ENCONTRADOS: ${dados} ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:47:34.692841" elapsed="0.000696"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:35.360981" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="sucesso_busca.png"&gt;&lt;img src="sucesso_busca.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>sucesso_busca.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:47:34.693712" elapsed="0.667503"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:33.668133" elapsed="1.693185"/>
+</branch>
+<branch type="ELSE">
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<arg>${NO_RESULTS_TEXT}</arg>
+<arg>Sem dados disponíveis</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="NOT RUN" start="2026-05-18T09:47:35.361587" elapsed="0.000044"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ⚠️ AVISO: A busca retornou "Sem dados disponíveis" ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:47:35.361770" elapsed="0.000036"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>sem_dados.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-18T09:47:35.361931" elapsed="0.000034"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:47:35.361388" elapsed="0.000627"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:47:33.668090" elapsed="1.693970"/>
+</if>
+<status status="PASS" start="2026-05-18T09:47:27.609207" elapsed="7.752941"/>
+</kw>
+<kw name="Gerar evidência" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:40.364026" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:35.363271" elapsed="5.000914"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:41.031677" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Tela_de_login.png"&gt;&lt;img src="Tela_de_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>Tela_de_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:47:40.364429" elapsed="0.667395"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:47:41.032047" elapsed="0.000581"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:35.362810" elapsed="5.669938"/>
+</kw>
+<kw name="Acessar Filtros" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:41.033396" elapsed="1.016101"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:42.050096" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[1]/button'.</msg>
+<arg>${FILTERS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:42.049774" elapsed="1.087943"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:41.033043" elapsed="2.104937"/>
+</kw>
+<kw name="Filtro Status da Estação" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATION_STATUS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:43.139289" elapsed="1.015580"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:44.155509" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[2]/div/div/div/div'.</msg>
+<arg>${STATION_STATUS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:44.155149" elapsed="1.056083"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:45.212355" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:45.212451" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:45.212500" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:45.211920" elapsed="0.507858"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:45.920905" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:45.720067" elapsed="0.201010"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:47:45.211755" elapsed="0.709419"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:45.922067" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:47:45.922142" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:47:45.922177" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:45.921547" elapsed="0.507634"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:46.630297" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:46.429471" elapsed="0.200986"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:47:45.921380" elapsed="0.709181"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:47:45.211412" elapsed="1.419233"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:46.631387" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:47:46.631495" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:47:46.631549" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:47:46.630879" elapsed="0.519107"/>
+</kw>
+<arg>${STATION_STATUS}</arg>
+<arg>2</arg>
+<status status="PASS" start="2026-05-18T09:47:43.138706" elapsed="4.011473"/>
+</kw>
+<kw name="Clicar em Filtrar" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_FILTER}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:47.150784" elapsed="1.015301"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:47:48.166707" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[1]'.</msg>
+<arg>${BTN_FILTER}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:47:48.166366" elapsed="2.620378"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User applied filters on Climate Home!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:47:50.787030" elapsed="0.000562"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:47.150540" elapsed="3.637235"/>
+</kw>
+<kw name="Aguardar dados carregarem" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:55.789076" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:50.788423" elapsed="5.000817"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:47:50.788107" elapsed="5.001272"/>
+</kw>
+<kw name="Validar que os dados foram filtrados" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:47:58.791250" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:47:55.790248" elapsed="3.001167"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATUS_OPTIONS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:58.791655" elapsed="1.017339"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${TBL_FILTERS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-05-18T09:47:59.809327" elapsed="1.013427"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:12.111611" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-18T09:48:12.111868" level="FAIL">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</msg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-05-18T09:48:00.824103" elapsed="11.290117">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</status>
+</kw>
+<msg time="2026-05-18T09:48:12.114418" level="INFO">${tem_dados} = False</msg>
+<var>${tem_dados}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-18T09:48:00.823127" elapsed="11.291330"/>
+</kw>
+<if>
+<branch type="IF" condition="${tem_dados}">
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${dados}</var>
+<arg>${TABLE_RESULTS}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-18T09:48:12.114814" elapsed="0.000038"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ✅ DADOS ENCONTRADOS: ${dados} ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:48:12.115048" elapsed="0.000035"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>sucesso_busca.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-18T09:48:12.115201" elapsed="0.000031"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:48:12.114601" elapsed="0.000676"/>
+</branch>
+<branch type="ELSE">
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:13.135618" level="INFO">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div' contains text 'Sem dados disponíveis'.</msg>
+<arg>${NO_RESULTS_TEXT}</arg>
+<arg>Sem dados disponíveis</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:48:12.115431" elapsed="1.020359"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ⚠️ AVISO: A busca retornou "Sem dados disponíveis" ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:48:13.136072" elapsed="0.000999"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:13.802823" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="sem_dados.png"&gt;&lt;img src="sem_dados.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>sem_dados.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:48:13.153910" elapsed="0.649064"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:12.115326" elapsed="1.687749"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:48:12.114564" elapsed="1.688572"/>
+</if>
+<status status="PASS" start="2026-05-18T09:47:55.789906" elapsed="18.013321"/>
+</kw>
+<kw name="Gerar evidência" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:48:18.805211" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:48:13.804258" elapsed="5.001127"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:19.464593" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Tela_de_login.png"&gt;&lt;img src="Tela_de_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>Tela_de_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:48:18.805611" elapsed="0.659139"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:48:19.464974" elapsed="0.000593"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:13.803767" elapsed="5.661929"/>
+</kw>
+<kw name="Acessar Filtros" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:48:19.466300" elapsed="1.038740"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:20.505966" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[1]/button'.</msg>
+<arg>${FILTERS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:48:20.505458" elapsed="1.095357"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:19.466005" elapsed="2.134950"/>
+</kw>
+<kw name="Filtro Status da Estação" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATION_STATUS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:48:21.601896" elapsed="1.017839"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:22.620276" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[2]/div/div/div/div'.</msg>
+<arg>${STATION_STATUS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:48:22.619991" elapsed="1.062059"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:23.683420" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:48:23.683524" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:48:23.683591" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:48:23.682915" elapsed="0.508193"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:48:24.392015" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:48:24.191349" elapsed="0.200835"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:48:23.682735" elapsed="0.709556"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:24.393261" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:48:24.393378" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:48:24.393435" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:48:24.392686" elapsed="0.507392"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:48:25.101286" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:48:24.900334" elapsed="0.201119"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:48:24.392511" elapsed="0.709041"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:25.102418" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:48:25.102517" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:48:25.102568" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:48:25.101917" elapsed="0.507317"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:48:25.810091" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:48:25.609521" elapsed="0.200782"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-05-18T09:48:25.101753" elapsed="0.708687"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:48:23.682281" elapsed="2.128280"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:25.811537" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:48:25.811675" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:48:25.811780" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:48:25.810864" elapsed="0.518895"/>
+</kw>
+<arg>${STATION_STATUS}</arg>
+<arg>3</arg>
+<status status="PASS" start="2026-05-18T09:48:21.601417" elapsed="4.728530"/>
+</kw>
+<kw name="Clicar em Filtrar" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_FILTER}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:48:26.330740" elapsed="1.016205"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:27.347547" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[1]'.</msg>
+<arg>${BTN_FILTER}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:48:27.347210" elapsed="2.613857"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User applied filters on Climate Home!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:48:29.961441" elapsed="0.000743"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:26.330398" elapsed="3.631917"/>
+</kw>
+<kw name="Aguardar dados carregarem" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:48:34.963532" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:48:29.962948" elapsed="5.000745"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:29.962619" elapsed="5.001214"/>
+</kw>
+<kw name="Validar que os dados foram filtrados" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:48:37.965506" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:48:34.964948" elapsed="3.000730"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATUS_OPTIONS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:48:37.965911" elapsed="1.016418"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${TBL_FILTERS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-05-18T09:48:38.982616" elapsed="1.014827"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:51.286155" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-18T09:48:51.286340" level="FAIL">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</msg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-05-18T09:48:39.998219" elapsed="11.289304">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</status>
+</kw>
+<msg time="2026-05-18T09:48:51.287717" level="INFO">${tem_dados} = False</msg>
+<var>${tem_dados}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-18T09:48:39.997734" elapsed="11.290020"/>
+</kw>
+<if>
+<branch type="IF" condition="${tem_dados}">
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${dados}</var>
+<arg>${TABLE_RESULTS}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-18T09:48:51.288114" elapsed="0.000040"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ✅ DADOS ENCONTRADOS: ${dados} ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:48:51.288278" elapsed="0.000032"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>sucesso_busca.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-18T09:48:51.288424" elapsed="0.000036"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:48:51.287897" elapsed="0.000608"/>
+</branch>
+<branch type="ELSE">
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:52.306069" level="INFO">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div' contains text 'Sem dados disponíveis'.</msg>
+<arg>${NO_RESULTS_TEXT}</arg>
+<arg>Sem dados disponíveis</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:48:51.288657" elapsed="1.017580"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ⚠️ AVISO: A busca retornou "Sem dados disponíveis" ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:48:52.306478" elapsed="0.000750"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:52.961241" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="sem_dados.png"&gt;&lt;img src="sem_dados.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>sem_dados.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:48:52.307489" elapsed="0.653900"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:51.288553" elapsed="1.672934"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:48:51.287861" elapsed="1.673685"/>
+</if>
+<status status="PASS" start="2026-05-18T09:48:34.964441" elapsed="17.997239"/>
+</kw>
+<kw name="Gerar evidência" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:48:57.963688" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:48:52.962820" elapsed="5.001026"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:58.613944" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Tela_de_login.png"&gt;&lt;img src="Tela_de_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>Tela_de_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:48:57.964086" elapsed="0.650005"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:48:58.614309" elapsed="0.000568"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:52.962299" elapsed="5.652705"/>
+</kw>
+<kw name="Acessar Filtros" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:48:58.615848" elapsed="1.017084"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:48:59.633637" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[1]/button'.</msg>
+<arg>${FILTERS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:48:59.633293" elapsed="1.090673"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:48:58.615442" elapsed="2.108704"/>
+</kw>
+<kw name="Filtro Status da Estação" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATION_STATUS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:49:00.725073" elapsed="1.017787"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:01.743465" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[2]/div/div/div/div'.</msg>
+<arg>${STATION_STATUS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:49:01.743145" elapsed="1.060098"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:02.804385" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:49:02.804484" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:49:02.804544" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:49:02.803945" elapsed="0.507526"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:49:03.512839" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:03.311841" elapsed="0.201157"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:49:02.803773" elapsed="0.709322"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:03.514032" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:49:03.514183" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:49:03.514269" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:49:03.513481" elapsed="0.507433"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:49:04.221885" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:04.021182" elapsed="0.200870"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:49:03.513310" elapsed="0.708843"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:04.222933" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:49:04.223003" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:49:04.223037" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:49:04.222540" elapsed="0.507558"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:49:04.930991" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:04.730400" elapsed="0.200753"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-05-18T09:49:04.222362" elapsed="0.708888"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:04.932101" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:49:04.932197" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:49:04.932254" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:49:04.931633" elapsed="0.507160"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:49:05.639584" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:05.439056" elapsed="0.200690"/>
+</kw>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-05-18T09:49:04.931463" elapsed="0.708382"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:49:02.803420" elapsed="2.836509"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:05.640792" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:49:05.640947" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:49:05.641043" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:49:05.640151" elapsed="0.521606"/>
+</kw>
+<arg>${STATION_STATUS}</arg>
+<arg>4</arg>
+<status status="PASS" start="2026-05-18T09:49:00.724637" elapsed="5.437314"/>
+</kw>
+<kw name="Clicar em Filtrar" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_FILTER}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:49:06.162910" elapsed="1.016011"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:07.179557" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[1]'.</msg>
+<arg>${BTN_FILTER}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:49:07.179259" elapsed="2.613093"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User applied filters on Climate Home!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:49:09.792625" elapsed="0.000610"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:49:06.162437" elapsed="3.630946"/>
+</kw>
+<kw name="Aguardar dados carregarem" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:49:14.794809" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:09.794009" elapsed="5.000993"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:49:09.793798" elapsed="5.001377"/>
+</kw>
+<kw name="Validar que os dados foram filtrados" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:49:17.797231" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:14.796215" elapsed="3.001177"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATUS_OPTIONS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:49:17.797628" elapsed="1.016938"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${TBL_FILTERS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-05-18T09:49:18.814852" elapsed="1.014850"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:31.098453" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-18T09:49:31.098657" level="FAIL">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</msg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-05-18T09:49:19.830523" elapsed="11.269356">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</status>
+</kw>
+<msg time="2026-05-18T09:49:31.100082" level="INFO">${tem_dados} = False</msg>
+<var>${tem_dados}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-18T09:49:19.829996" elapsed="11.270132"/>
+</kw>
+<if>
+<branch type="IF" condition="${tem_dados}">
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${dados}</var>
+<arg>${TABLE_RESULTS}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-18T09:49:31.100518" elapsed="0.000039"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ✅ DADOS ENCONTRADOS: ${dados} ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:49:31.100678" elapsed="0.000034"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>sucesso_busca.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-18T09:49:31.100831" elapsed="0.000032"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:49:31.100287" elapsed="0.000621"/>
+</branch>
+<branch type="ELSE">
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:32.118008" level="INFO">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div' contains text 'Sem dados disponíveis'.</msg>
+<arg>${NO_RESULTS_TEXT}</arg>
+<arg>Sem dados disponíveis</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:49:31.101064" elapsed="1.017115"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ⚠️ AVISO: A busca retornou "Sem dados disponíveis" ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:49:32.118412" elapsed="0.000724"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:32.779158" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="sem_dados.png"&gt;&lt;img src="sem_dados.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>sem_dados.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:49:32.119316" elapsed="0.659987"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:49:31.100956" elapsed="1.678441"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:49:31.100247" elapsed="1.679206"/>
+</if>
+<status status="PASS" start="2026-05-18T09:49:14.795813" elapsed="17.983722"/>
+</kw>
+<kw name="Gerar evidência" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:49:37.781396" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:32.780434" elapsed="5.001128"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:38.427159" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Tela_de_login.png"&gt;&lt;img src="Tela_de_login.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>Tela_de_login.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:49:37.781804" elapsed="0.645558"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:49:38.427696" elapsed="0.000807"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:49:32.779937" elapsed="5.648700"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:49:38.429311" elapsed="2.582441"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:49:38.428955" elapsed="2.582955"/>
+</kw>
+<doc>Dados disponíveis e SmartConnect respondendo</doc>
+<tag>Filtros</tag>
+<status status="PASS" start="2026-05-18T09:46:42.850206" elapsed="178.162083"/>
+</test>
+<test id="s1-t3" name="Cenário 3: Limpar filtros" line="58">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:41.013656" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:49:41.013452" elapsed="2.772093"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:49:43.785876" elapsed="0.615932"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:49:44.402154" elapsed="0.000309"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:44.402833" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:49:44.402613" elapsed="1.583979"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:45.987217" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:49:47.013085" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:49:45.986927" elapsed="1.558917"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:49:47.546403" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:49:47.546105" elapsed="2.587672"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:49:50.134051" elapsed="0.000646"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:49:41.013215" elapsed="9.121612"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:00.136280" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:49:50.135533" elapsed="10.000928"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:00.137076" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:00.136725" elapsed="2.376427"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:50:02.513429" elapsed="0.504605"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:50:03.018302" elapsed="0.000555"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:49:50.135222" elapsed="12.883777"/>
+</kw>
+<kw name="Acessar Filtros" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:03.019643" elapsed="1.019921"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:04.040157" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[1]/button'.</msg>
+<arg>${FILTERS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:04.039863" elapsed="1.085068"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:03.019318" elapsed="2.105795"/>
+</kw>
+<kw name="Filtro Tipo de localidades" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOCATION_TYPE}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:05.126136" elapsed="1.016895"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:06.143644" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[1]/div[1]/div/div/div'.</msg>
+<arg>${LOCATION_TYPE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:06.143313" elapsed="1.067134"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:07.211480" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:50:07.211555" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:50:07.211590" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:07.211156" elapsed="0.507522"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:07.919529" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:07.718945" elapsed="0.200747"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:50:07.210988" elapsed="0.708800"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:07.920589" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:50:07.920661" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:50:07.920697" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:07.920180" elapsed="0.506932"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:08.628322" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:08.427447" elapsed="0.201096"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:50:07.920007" elapsed="0.708620"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:08.629273" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:50:08.629339" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:50:08.629372" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:08.628910" elapsed="0.506826"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:09.336713" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:09.136022" elapsed="0.200850"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-05-18T09:50:08.628781" elapsed="0.708186"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:50:07.210628" elapsed="2.126420"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:09.337714" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:50:09.337783" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:50:09.337823" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:09.337283" elapsed="0.538684"/>
+</kw>
+<arg>${LOCATION_TYPE}</arg>
+<arg>3</arg>
+<status status="PASS" start="2026-05-18T09:50:05.125559" elapsed="4.750587"/>
+</kw>
+<kw name="Filtro Seleção detalhada" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DETAILED_SELECTION}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:09.877180" elapsed="1.015997"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:10.893835" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[1]/div[2]/div/div/div'.</msg>
+<arg>${DETAILED_SELECTION}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:10.893459" elapsed="1.061808"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:11.956364" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:50:11.956435" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:50:11.956469" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:11.955961" elapsed="0.508437"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:12.665567" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:12.464798" elapsed="0.200915"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:50:11.955794" elapsed="0.710000"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:12.666465" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:50:12.666539" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:50:12.666572" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:12.666100" elapsed="0.506352"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:13.373670" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:13.172736" elapsed="0.201105"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:50:12.665959" elapsed="0.707981"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:50:11.955445" elapsed="1.418579"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:13.374775" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:50:13.374846" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:50:13.374880" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:13.374266" elapsed="0.524047"/>
+</kw>
+<arg>${DETAILED_SELECTION}</arg>
+<arg>2</arg>
+<status status="PASS" start="2026-05-18T09:50:09.876623" elapsed="4.021884"/>
+</kw>
+<kw name="Filtro Status da Estação" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATION_STATUS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:13.899416" elapsed="1.015213"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:14.915260" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[2]/div/div/div/div'.</msg>
+<arg>${STATION_STATUS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:14.914923" elapsed="1.054429"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:15.970524" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:50:15.970620" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:50:15.970670" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:15.970043" elapsed="0.506959"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:16.677745" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:16.477254" elapsed="0.200729"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:50:15.969877" elapsed="0.708231"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:50:15.969544" elapsed="0.708647"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:16.678866" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:50:16.678942" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:50:16.678978" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:16.678427" elapsed="0.526208"/>
+</kw>
+<arg>${STATION_STATUS}</arg>
+<arg>1</arg>
+<status status="PASS" start="2026-05-18T09:50:13.898997" elapsed="3.305828"/>
+</kw>
+<kw name="Clicar em Filtrar" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_FILTER}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:17.205602" elapsed="1.016499"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:18.222722" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[1]'.</msg>
+<arg>${BTN_FILTER}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:18.222396" elapsed="2.629381"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User applied filters on Climate Home!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:50:20.851991" elapsed="0.000421"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:17.205254" elapsed="3.647243"/>
+</kw>
+<kw name="Aguardar dados carregarem" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:25.853678" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:20.852893" elapsed="5.000941"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:20.852691" elapsed="5.001277"/>
+</kw>
+<kw name="Acessar Filtros" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:25.854748" elapsed="1.014567"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:26.869913" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[1]/button'.</msg>
+<arg>${FILTERS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:26.869586" elapsed="1.072200"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:25.854355" elapsed="2.087611"/>
+</kw>
+<kw name="Clicar em Limpar Filtros na tela de filtros" owner="base_variables">
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${CLEAR_FILTERS_OPTIONS_SCREEN}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:27.942898" elapsed="1.015498"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CLEAR_FILTERS_OPTIONS_SCREEN}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:28.958669" elapsed="1.012701"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:29.972019" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[2]'.</msg>
+<arg>${CLEAR_FILTERS_OPTIONS_SCREEN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:29.971685" elapsed="2.589296"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:32.561577" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[1]'.</msg>
+<arg>${BTN_FILTER}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:50:32.561250" elapsed="2.591730"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:36.167548" level="INFO">Current page contains text 'Sem dados disponíveis'.</msg>
+<arg>Sem dados disponíveis</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-18T09:50:35.153252" elapsed="1.014466"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User cleared filters on Filters Screen!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:50:36.167950" elapsed="0.000591"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:27.942507" elapsed="8.226155"/>
+</kw>
+<kw name="Validar que os filtros foram limpos" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:50:39.169908" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:50:36.169204" elapsed="3.000883"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATUS_OPTIONS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:39.170316" elapsed="1.015297"/>
+</kw>
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${TBL_FILTERS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-05-18T09:50:40.185836" elapsed="1.015534"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:52.476455" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-18T09:50:52.476620" level="FAIL">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</msg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-05-18T09:50:41.202095" elapsed="11.275317">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/p[2]' not visible after 10 seconds.</status>
+</kw>
+<msg time="2026-05-18T09:50:52.477549" level="INFO">${tem_dados} = False</msg>
+<var>${tem_dados}</var>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${PAGE_FILTERS}</arg>
+<arg>10s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-18T09:50:41.201661" elapsed="11.275912"/>
+</kw>
+<if>
+<branch type="IF" condition="${tem_dados}">
+<kw name="Get Text" owner="SeleniumLibrary">
+<var>${dados}</var>
+<arg>${TABLE_RESULTS}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-18T09:50:52.477840" elapsed="0.000026"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ❌ DADOS ENCONTRADOS: ${dados} Filtros não limpos! ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:50:52.477948" elapsed="0.000020"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>botao_limpar_filtros_erro.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-18T09:50:52.478062" elapsed="0.000021"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:50:52.477680" elapsed="0.000446"/>
+</branch>
+<branch type="ELSE">
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:53.498017" level="INFO">Element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div' contains text 'Sem dados disponíveis'.</msg>
+<arg>${NO_RESULTS_TEXT}</arg>
+<arg>Sem dados disponíveis</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:50:52.478230" elapsed="1.019957"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}--- ✅ FILTROS LIMPOS ---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:50:53.498431" elapsed="0.000626"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:54.138649" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="filtros_limpos.png"&gt;&lt;img src="filtros_limpos.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>filtros_limpos.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:50:53.499233" elapsed="0.639566"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:52.478159" elapsed="1.660733"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:50:52.477652" elapsed="1.661303"/>
+</if>
+<status status="PASS" start="2026-05-18T09:50:36.168991" elapsed="17.970050"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:50:54.139788" elapsed="2.572874"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:54.139444" elapsed="2.573359"/>
+</kw>
+<doc>Limpeza após aplicação de filtros</doc>
+<tag>Clean</tag>
+<status status="PASS" start="2026-05-18T09:49:41.012737" elapsed="75.700392"/>
+</test>
+<test id="s1-t4" name=" Cenário 4: Salvar filtros favoritos" line="74">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:50:56.714454" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:50:56.714241" elapsed="2.930219"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:50:59.644755" elapsed="0.586488"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:51:00.231535" elapsed="0.000313"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:00.232269" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:00.231999" elapsed="1.582409"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:01.815037" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:51:02.841388" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:01.814697" elapsed="1.560109"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:03.375395" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:03.375099" elapsed="2.571130"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:51:05.946457" elapsed="0.000478"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:50:56.714004" elapsed="9.233014"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:15.948295" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:05.947492" elapsed="10.000952"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:15.948974" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:15.948621" elapsed="2.041947"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:51:17.990868" elapsed="0.504796"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:51:18.495870" elapsed="0.000384"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:51:05.947271" elapsed="12.549057"/>
+</kw>
+<kw name="Acessar Filtros" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FILTERS}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:18.496732" elapsed="1.016639"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:19.513862" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[1]/button'.</msg>
+<arg>${FILTERS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:19.513614" elapsed="1.083313"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:51:18.496541" elapsed="2.100563"/>
+</kw>
+<kw name="Filtro Tipo de localidades" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOCATION_TYPE}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:20.598050" elapsed="1.015414"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:21.614049" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[1]/div[1]/div/div/div'.</msg>
+<arg>${LOCATION_TYPE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:21.613725" elapsed="1.062003"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:22.676868" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:51:22.676961" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:51:22.676998" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:22.676422" elapsed="0.508543"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:23.385748" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:23.185245" elapsed="0.200662"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:51:22.676252" elapsed="0.709755"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:23.386841" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:51:23.386935" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:51:23.386988" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:23.386372" elapsed="0.507535"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:24.095041" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:23.894195" elapsed="0.201029"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:51:23.386207" elapsed="0.709111"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:24.096143" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:51:24.096230" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:51:24.096281" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:24.095668" elapsed="0.507117"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:24.803928" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:24.603001" elapsed="0.201087"/>
+</kw>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-05-18T09:51:24.095492" elapsed="0.708699"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:51:22.675909" elapsed="2.128359"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:24.804902" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:51:24.804971" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:51:24.805004" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:24.804498" elapsed="0.538755"/>
+</kw>
+<arg>${LOCATION_TYPE}</arg>
+<arg>3</arg>
+<status status="PASS" start="2026-05-18T09:51:20.597599" elapsed="4.745838"/>
+</kw>
+<kw name="Filtro Seleção detalhada" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${DETAILED_SELECTION}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:25.344364" elapsed="1.015743"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:26.360833" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[1]/div[2]/div/div/div'.</msg>
+<arg>${DETAILED_SELECTION}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:26.360467" elapsed="1.060338"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:27.422037" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:51:27.422130" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:51:27.422167" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:27.421571" elapsed="0.507387"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:28.130025" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:27.929236" elapsed="0.200963"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:51:27.421394" elapsed="0.708907"/>
+</iter>
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:28.131169" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:51:28.131264" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:51:28.131315" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:28.130694" elapsed="0.507170"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:28.839111" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:28.638148" elapsed="0.201124"/>
+</kw>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-05-18T09:51:28.130528" elapsed="0.708843"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:51:27.421020" elapsed="1.418431"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:28.840024" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:51:28.840109" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:51:28.840146" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:28.839632" elapsed="0.520047"/>
+</kw>
+<arg>${DETAILED_SELECTION}</arg>
+<arg>2</arg>
+<status status="PASS" start="2026-05-18T09:51:25.343913" elapsed="4.015955"/>
+</kw>
+<kw name="Filtro Status da Estação" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${STATION_STATUS}</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:29.360889" elapsed="1.016017"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:30.377599" level="INFO">Clicking element 'xpath=/html/body/div[2]/div[3]/div[2]/div[1]/div/div[2]/div/div/div/div'.</msg>
+<arg>${STATION_STATUS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:30.377254" elapsed="1.051502"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:31.429736" level="INFO">Sending key(s) ('ARROW_DOWN',) to page.</msg>
+<msg time="2026-05-18T09:51:31.429806" level="INFO">Pressing special key ARROW_DOWN to browser.</msg>
+<msg time="2026-05-18T09:51:31.429840" level="INFO">Releasing special key ARROW_DOWN.</msg>
+<arg>NONE</arg>
+<arg>ARROW_DOWN</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:31.429415" elapsed="0.507384"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:32.137831" level="INFO">Slept 200 milliseconds.</msg>
+<arg>0.2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:31.937075" elapsed="0.200917"/>
+</kw>
+<var name="${i}">0</var>
+<status status="PASS" start="2026-05-18T09:51:31.429285" elapsed="0.708807"/>
+</iter>
+<var>${i}</var>
+<value>${quantidade_de_vezes}</value>
+<status status="PASS" start="2026-05-18T09:51:31.428935" elapsed="0.709232"/>
+</for>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:32.138797" level="INFO">Sending key(s) ('ENTER',) to page.</msg>
+<msg time="2026-05-18T09:51:32.138863" level="INFO">Pressing special key ENTER to browser.</msg>
+<msg time="2026-05-18T09:51:32.138897" level="INFO">Releasing special key ENTER.</msg>
+<arg>NONE</arg>
+<arg>ENTER</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:32.138378" elapsed="0.524098"/>
+</kw>
+<arg>${STATION_STATUS}</arg>
+<arg>1</arg>
+<status status="PASS" start="2026-05-18T09:51:29.360367" elapsed="3.302248"/>
+</kw>
+<kw name="Clicar em Filtrar" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_FILTER}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:32.663151" elapsed="1.016558"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:33.680318" level="INFO">Clicking button 'xpath=/html/body/div[2]/div[3]/div[2]/div[2]/button[1]'.</msg>
+<arg>${BTN_FILTER}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:33.679989" elapsed="2.636205"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User applied filters on Climate Home!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:51:36.316472" elapsed="0.000584"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:51:32.662914" elapsed="3.654263"/>
+</kw>
+<kw name="Salvar em favoritar filtro novo - C.Vale" owner="base_variables">
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${FAVORITE_FILTER_CVALE}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:36.317915" elapsed="1.015738"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${FAVORITE_FILTER_CVALE}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:37.333942" elapsed="1.013137"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:38.347709" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[2]/button'.</msg>
+<arg>${FAVORITE_FILTER_CVALE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:38.347363" elapsed="1.065723"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${CVALE_NAME_FILTER}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:39.413358" elapsed="1.013564"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CVALE_NAME_FILTER}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:40.427196" elapsed="1.011889"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:42.452066" level="INFO">Current page contains text 'Nome do filtro'.</msg>
+<arg>Nome do filtro</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-18T09:51:41.439371" elapsed="1.012840"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:42.457851" level="INFO">Sending key(s) ('Filtro 1',) to xpath=/html/body/div[3]/div[3]/div/div[1] element.</msg>
+<msg time="2026-05-18T09:51:43.731032" level="INFO">Sending keys Filtro 1</msg>
+<arg>${CVALE_NAME_FILTER}</arg>
+<arg>Filtro 1</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-18T09:51:42.452405" elapsed="1.834033"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${BTN_SAVE_FAVORITE}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:44.286715" elapsed="1.017454"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_SAVE_FAVORITE}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:45.304487" elapsed="1.013110"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:46.983111" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="filtros_favorito.png"&gt;&lt;img src="filtros_favorito.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>filtros_favorito.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:51:46.317903" elapsed="0.665333"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:46.983671" level="INFO">Clicking element 'xpath=//div[@role='dialog']//button[contains(., 'Salvar')]'.</msg>
+<arg>${BTN_SAVE_FAVORITE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:46.983406" elapsed="1.070437"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User save the filter as favorite!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:51:48.054118" elapsed="0.000563"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:51:36.317592" elapsed="11.737264"/>
+</kw>
+<kw name="Aguardar dados carregarem" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:51:53.056195" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:51:48.055519" elapsed="5.000866"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:51:48.055197" elapsed="5.001312"/>
+</kw>
+<kw name="Acessar filtros favoritos - C.Vale" owner="base_variables">
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${BTN_FAVORITE_CVALE}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:53.057432" elapsed="1.021780"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BTN_FAVORITE_CVALE}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:54.079540" elapsed="1.013847"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:55.093981" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[2]/div/div[2]/div[1]/div/div/div/button'.</msg>
+<arg>${BTN_FAVORITE_CVALE}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:55.093661" elapsed="1.061064"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:56.847269" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="filtros_favoritos_salvos_cvale.png"&gt;&lt;img src="filtros_favoritos_salvos_cvale.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>filtros_favoritos_salvos_cvale.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:51:56.155004" elapsed="0.692382"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User accessed favorite filters!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:51:56.847564" elapsed="0.000493"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:51:53.056999" elapsed="3.791158"/>
+</kw>
+<kw name="Excluir Filtro Favorito - C.Vale" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//input[@placeholder='Selecionar filtro']</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:56.848648" elapsed="1.015354"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:57.864580" level="INFO">Clicking element 'xpath=//input[@placeholder='Selecionar filtro']'.</msg>
+<arg>xpath=//input[@placeholder='Selecionar filtro']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:57.864281" elapsed="1.056533"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:51:58.921478" level="INFO">${btn_lixeira} = xpath=//li[contains(., 'Filtro 1')]//button[@aria-label='Excluir filtro']</msg>
+<var>${btn_lixeira}</var>
+<arg>xpath=//li[contains(., '${nome_filtro}')]//button[@aria-label='Excluir filtro']</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:51:58.921033" elapsed="0.000474"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${btn_lixeira}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:51:58.921622" elapsed="1.015425"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:51:59.937640" level="INFO">Clicking element 'xpath=//li[contains(., 'Filtro 1')]//button[@aria-label='Excluir filtro']'.</msg>
+<arg>${btn_lixeira}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:51:59.937320" elapsed="1.060178"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:01.646202" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="exclusao_Filtro%201.png"&gt;&lt;img src="exclusao_Filtro%201.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>exclusao_${nome_filtro}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:52:00.997735" elapsed="0.648626"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Lixeira do filtro "${nome_filtro}" clicada!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:01.646603" elapsed="0.000638"/>
+</kw>
+<arg>Filtro 1</arg>
+<status status="PASS" start="2026-05-18T09:51:56.848419" elapsed="4.798978"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:52:01.647919" elapsed="2.579615"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:52:01.647683" elapsed="2.580028"/>
+</kw>
+<doc>Salvar filtros favoritos</doc>
+<tag>Favoritos</tag>
+<status status="PASS" start="2026-05-18T09:50:56.713571" elapsed="67.514447"/>
+</test>
+<test id="s1-t5" name="Cenário 5: : Consistência dos status (Ativo, Inativo, etc.)" line="90">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:04.229386" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:52:04.229193" elapsed="2.954897"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:52:07.184430" elapsed="0.558272"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:52:07.742976" elapsed="0.000286"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:07.743663" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:07.743402" elapsed="1.584710"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:09.328795" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:52:10.354130" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:09.328453" elapsed="1.559647"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:10.888725" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:10.888399" elapsed="2.570589"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:13.459253" elapsed="0.000637"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:52:04.228962" elapsed="9.231076"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:52:23.461681" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:52:13.460948" elapsed="10.000912"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:23.462429" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:23.462096" elapsed="2.258694"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:52:25.720997" elapsed="0.545475"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:26.266741" elapsed="0.000559"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:52:13.460531" elapsed="12.806891"/>
+</kw>
+<kw name="Validar Consistencia Dos Status" owner="base_variables">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:52:26.268614" level="INFO">${selector} = xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Ativo')]</msg>
+<var>${selector}</var>
+<arg>xpath=//div[contains(@class, 'MuiBox-root') and contains(., '${status_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:52:26.268179" elapsed="0.000477"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${selector}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:52:26.268799" elapsed="1.731630"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:28.001027" level="INFO">Clicking element 'xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Ativo')]'.</msg>
+<arg>${selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:28.000705" elapsed="1.105698"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:52:30.607193" level="INFO">Slept 1 second 500 milliseconds.</msg>
+<arg>1.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:52:29.106675" elapsed="1.500675"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:31.262800" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="status_Ativo.png"&gt;&lt;img src="status_Ativo.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>status_${status_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:52:30.607586" elapsed="0.655340"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Clique realizado no status: ${status_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:31.263104" elapsed="0.000551"/>
+</kw>
+<arg>Ativo</arg>
+<status status="PASS" start="2026-05-18T09:52:26.267754" elapsed="4.996029"/>
+</kw>
+<kw name="Validar Consistencia Dos Status" owner="base_variables">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:52:31.264559" level="INFO">${selector} = xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Pendente')]</msg>
+<var>${selector}</var>
+<arg>xpath=//div[contains(@class, 'MuiBox-root') and contains(., '${status_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:52:31.264312" elapsed="0.000273"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${selector}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:52:31.264689" elapsed="1.015746"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:32.280936" level="INFO">Clicking element 'xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Pendente')]'.</msg>
+<arg>${selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:32.280654" elapsed="1.102676"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:52:34.884555" level="INFO">Slept 1 second 500 milliseconds.</msg>
+<arg>1.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:52:33.383594" elapsed="1.501119"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:35.538985" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="status_Pendente.png"&gt;&lt;img src="status_Pendente.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>status_${status_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:52:34.884949" elapsed="0.654151"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Clique realizado no status: ${status_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:35.539269" elapsed="0.000479"/>
+</kw>
+<arg>Pendente</arg>
+<status status="PASS" start="2026-05-18T09:52:31.264064" elapsed="4.275811"/>
+</kw>
+<kw name="Validar Consistencia Dos Status" owner="base_variables">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:52:35.541027" level="INFO">${selector} = xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Manutenção')]</msg>
+<var>${selector}</var>
+<arg>xpath=//div[contains(@class, 'MuiBox-root') and contains(., '${status_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:52:35.540603" elapsed="0.000468"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${selector}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:52:35.541220" elapsed="1.017382"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:36.559197" level="INFO">Clicking element 'xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Manutenção')]'.</msg>
+<arg>${selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:36.558878" elapsed="1.091217"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:52:39.151466" level="INFO">Slept 1 second 500 milliseconds.</msg>
+<arg>1.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:52:37.650682" elapsed="1.501001"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:39.801907" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="status_Manuten%C3%A7%C3%A3o.png"&gt;&lt;img src="status_Manuten%C3%A7%C3%A3o.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>status_${status_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:52:39.152010" elapsed="0.650054"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Clique realizado no status: ${status_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:39.802306" elapsed="0.000555"/>
+</kw>
+<arg>Manutenção</arg>
+<status status="PASS" start="2026-05-18T09:52:35.540247" elapsed="4.262741"/>
+</kw>
+<kw name="Validar Consistencia Dos Status" owner="base_variables">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:52:39.804130" level="INFO">${selector} = xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Suporte')]</msg>
+<var>${selector}</var>
+<arg>xpath=//div[contains(@class, 'MuiBox-root') and contains(., '${status_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:52:39.803688" elapsed="0.000486"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${selector}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:52:39.804375" elapsed="1.015396"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:40.820370" level="INFO">Clicking element 'xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Suporte')]'.</msg>
+<arg>${selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:40.820045" elapsed="1.085482"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:52:43.406469" level="INFO">Slept 1 second 500 milliseconds.</msg>
+<arg>1.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:52:41.905802" elapsed="1.500825"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:44.086260" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="status_Suporte.png"&gt;&lt;img src="status_Suporte.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>status_${status_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:52:43.406866" elapsed="0.679545"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Clique realizado no status: ${status_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:44.086642" elapsed="0.000593"/>
+</kw>
+<arg>Suporte</arg>
+<status status="PASS" start="2026-05-18T09:52:39.803261" elapsed="4.284111"/>
+</kw>
+<kw name="Validar Consistencia Dos Status" owner="base_variables">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:52:44.088149" level="INFO">${selector} = xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Inativo')]</msg>
+<var>${selector}</var>
+<arg>xpath=//div[contains(@class, 'MuiBox-root') and contains(., '${status_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:52:44.087890" elapsed="0.000284"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${selector}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:52:44.088278" elapsed="1.016620"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:45.105361" level="INFO">Clicking element 'xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Inativo')]'.</msg>
+<arg>${selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:45.105115" elapsed="1.085605"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:52:47.691876" level="INFO">Slept 1 second 500 milliseconds.</msg>
+<arg>1.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:52:46.190987" elapsed="1.501045"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:48.373668" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="status_Inativo.png"&gt;&lt;img src="status_Inativo.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>status_${status_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:52:47.692266" elapsed="0.681555"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Clique realizado no status: ${status_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:48.373997" elapsed="0.000468"/>
+</kw>
+<arg>Inativo</arg>
+<status status="PASS" start="2026-05-18T09:52:44.087661" elapsed="4.286932"/>
+</kw>
+<kw name="Validar Consistencia Dos Status" owner="base_variables">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:52:48.375320" level="INFO">${selector} = xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Desabilitado')]</msg>
+<var>${selector}</var>
+<arg>xpath=//div[contains(@class, 'MuiBox-root') and contains(., '${status_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:52:48.375071" elapsed="0.000274"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${selector}</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:52:48.375450" elapsed="1.015646"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:49.391715" level="INFO">Clicking element 'xpath=//div[contains(@class, 'MuiBox-root') and contains(., 'Desabilitado')]'.</msg>
+<arg>${selector}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:49.391372" elapsed="1.088543"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:52:51.981069" level="INFO">Slept 1 second 500 milliseconds.</msg>
+<arg>1.5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:52:50.480160" elapsed="1.501069"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:52.632196" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="status_Desabilitado.png"&gt;&lt;img src="status_Desabilitado.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>status_${status_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:52:51.981463" elapsed="0.650860"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Clique realizado no status: ${status_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:52:52.632493" elapsed="0.000445"/>
+</kw>
+<arg>Desabilitado</arg>
+<status status="PASS" start="2026-05-18T09:52:48.374851" elapsed="4.258204"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:52:52.634035" elapsed="2.579693"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:52:52.633739" elapsed="2.580209"/>
+</kw>
+<doc>Verificar consistência dos status apresentados no filtro de estações</doc>
+<tag>Consistência</tag>
+<status status="PASS" start="2026-05-18T09:52:04.228463" elapsed="50.986008"/>
+</test>
+<test id="s1-t6" name="Cenário 7: Grandezas funcionais no mapa" line="117">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:55.216035" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:52:55.215842" elapsed="2.929990"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:52:58.146121" elapsed="0.630225"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:52:58.776593" elapsed="0.000296"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:52:58.777317" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:52:58.777033" elapsed="1.591982"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:00.369640" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:53:01.395304" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:00.369293" elapsed="1.557798"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:01.927697" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:01.927358" elapsed="2.570904"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:04.498581" elapsed="0.000514"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:52:55.215531" elapsed="9.283657"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:53:14.500092" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:53:04.499675" elapsed="10.000584"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:14.500834" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:14.500499" elapsed="2.030745"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:53:16.531520" elapsed="0.504344"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:17.036140" elapsed="0.000705"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:53:04.499452" elapsed="12.537517"/>
+</kw>
+<kw name="Gerar evidência mapa" owner="base_variables">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:18.051978" level="INFO">Current page contains text 'Precipitação'.</msg>
+<arg>Precipitação</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-18T09:53:17.037614" elapsed="1.014498"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:18.726486" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_padrao.png"&gt;&lt;img src="mapa_padrao.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_padrao.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:53:18.052301" elapsed="0.674351"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:18.726894" elapsed="0.000529"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:53:17.037289" elapsed="1.690262"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:18.728252" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:18.728058" elapsed="1.066094"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:53:19.794982" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Temperatura')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:53:19.794430" elapsed="0.000597"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:53:19.795182" elapsed="1.020372"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:20.815858" elapsed="1.014709"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:21.831168" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Temperatura')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:21.830843" elapsed="1.083617"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:23.575390" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Temperatura.png"&gt;&lt;img src="mapa_Temperatura.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:53:22.914779" elapsed="0.660762"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:23.575762" elapsed="0.000480"/>
+</kw>
+<arg>Temperatura</arg>
+<status status="PASS" start="2026-05-18T09:53:18.727834" elapsed="4.848539"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:23.577220" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:23.577059" elapsed="1.051572"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:53:24.629212" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Status')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:53:24.628845" elapsed="0.000420"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:53:24.629360" elapsed="1.017135"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:25.646769" elapsed="1.013739"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:26.661116" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Status')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:26.660781" elapsed="1.073034"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:28.401312" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Status.png"&gt;&lt;img src="mapa_Status.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:53:27.734100" elapsed="0.667325"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:28.401598" elapsed="0.000413"/>
+</kw>
+<arg>Status</arg>
+<status status="PASS" start="2026-05-18T09:53:23.576755" elapsed="4.825339"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:28.402693" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:28.402536" elapsed="1.051213"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:53:29.454530" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Umidade')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:53:29.454025" elapsed="0.000546"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:53:29.454714" elapsed="1.017733"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:30.472759" elapsed="1.013806"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:31.487181" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Umidade')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:31.486842" elapsed="1.081246"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:33.227111" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Umidade.png"&gt;&lt;img src="mapa_Umidade.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:53:32.568380" elapsed="0.658858"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:33.227426" elapsed="0.000475"/>
+</kw>
+<arg>Umidade</arg>
+<status status="PASS" start="2026-05-18T09:53:28.402323" elapsed="4.825721"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:33.228884" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:33.228693" elapsed="1.068405"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:53:34.297951" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Luminosidade')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:53:34.297418" elapsed="0.000564"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:53:34.298095" elapsed="1.016002"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:35.314401" elapsed="1.013943"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:36.329122" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Luminosidade')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:36.328709" elapsed="1.079083"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:38.051827" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Luminosidade.png"&gt;&lt;img src="mapa_Luminosidade.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:53:37.408069" elapsed="0.643898"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:38.052144" elapsed="0.000441"/>
+</kw>
+<arg>Luminosidade</arg>
+<status status="PASS" start="2026-05-18T09:53:33.228407" elapsed="4.824260"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:38.053280" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:38.053119" elapsed="1.052875"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:53:39.106727" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Vel. Vento')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:53:39.106288" elapsed="0.000467"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:53:39.106858" elapsed="1.016590"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:40.123721" elapsed="1.012535"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:41.136942" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Vel. Vento')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:41.136599" elapsed="1.077126"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:42.857201" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Vel.%20Vento.png"&gt;&lt;img src="mapa_Vel.%20Vento.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:53:42.213955" elapsed="0.643396"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:42.857575" elapsed="0.000592"/>
+</kw>
+<arg>Vel. Vento</arg>
+<status status="PASS" start="2026-05-18T09:53:38.052900" elapsed="4.805396"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:53:42.858726" elapsed="2.568854"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:53:42.858530" elapsed="2.569215"/>
+</kw>
+<doc>Verificar que as grandezas funcionais estão sendo apresentadas no mapa</doc>
+<tag>Mapa</tag>
+<status status="PASS" start="2026-05-18T09:52:55.214930" elapsed="50.213255"/>
+</test>
+<test id="s1-t7" name="Cenário 8: Mapa de calor" line="130">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:45.429390" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:53:45.429197" elapsed="2.949499"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:53:48.379017" elapsed="0.618005"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:53:48.997334" elapsed="0.000290"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:48.997997" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:48.997766" elapsed="1.588867"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:50.587290" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:53:51.613057" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:50.586922" elapsed="1.560286"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:53:52.147826" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:53:52.147483" elapsed="2.568498"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:53:54.716274" elapsed="0.000742"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:53:45.428956" elapsed="9.288324"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:54:04.718942" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:53:54.718130" elapsed="10.000938"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:04.719492" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:04.719253" elapsed="2.137775"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:54:06.857310" elapsed="0.504457"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:07.362032" elapsed="0.000593"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:53:54.717838" elapsed="12.644918"/>
+</kw>
+<kw name="Clicar no switch de mapa de calor" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${HEATMAP_SWITCH}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:54:07.363405" elapsed="1.020233"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:08.384288" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[2]/div/div[2]/span'.</msg>
+<arg>${HEATMAP_SWITCH}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:08.383926" elapsed="1.070478"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:10.150268" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_de_calor.png"&gt;&lt;img src="mapa_de_calor.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_de_calor.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:54:09.454682" elapsed="0.695715"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa de calor ativado!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:10.150600" elapsed="0.000530"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:54:07.363072" elapsed="2.788190"/>
+</kw>
+<kw name="Gerar evidência mapa" owner="base_variables">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:11.166928" level="INFO">Current page contains text 'Precipitação'.</msg>
+<arg>Precipitação</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-18T09:54:10.151744" elapsed="1.015355"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:11.828817" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_padrao.png"&gt;&lt;img src="mapa_padrao.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_padrao.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:54:11.167344" elapsed="0.661623"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:11.829190" elapsed="0.000568"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:54:10.151519" elapsed="1.678355"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:11.830686" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:11.830520" elapsed="1.067652"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:54:12.898969" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Temperatura')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:54:12.898451" elapsed="0.000559"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:54:12.899155" elapsed="1.015422"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:13.914852" elapsed="1.012832"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:14.928271" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Temperatura')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:14.927948" elapsed="1.089964"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:16.678314" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Temperatura.png"&gt;&lt;img src="mapa_Temperatura.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:54:16.018255" elapsed="0.660174"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:16.678611" elapsed="0.000483"/>
+</kw>
+<arg>Temperatura</arg>
+<status status="PASS" start="2026-05-18T09:54:11.830259" elapsed="4.848965"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:16.680066" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:16.679894" elapsed="1.051056"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:54:17.731653" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Status')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:54:17.731235" elapsed="0.000447"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:54:17.731778" elapsed="1.014455"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:18.746507" elapsed="1.012360"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:19.759461" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Status')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:19.759139" elapsed="1.077759"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:21.517120" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Status.png"&gt;&lt;img src="mapa_Status.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:54:20.837144" elapsed="0.680129"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:21.517504" elapsed="0.000449"/>
+</kw>
+<arg>Status</arg>
+<status status="PASS" start="2026-05-18T09:54:16.679564" elapsed="4.838468"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:21.518641" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:21.518482" elapsed="1.049542"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:54:22.568613" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Umidade')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:54:22.568238" elapsed="0.000403"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:54:22.568738" elapsed="1.016332"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:23.585347" elapsed="1.012292"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:24.598256" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Umidade')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:24.597923" elapsed="1.080213"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:26.345210" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Umidade.png"&gt;&lt;img src="mapa_Umidade.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:54:25.678422" elapsed="0.666903"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:26.345493" elapsed="0.000432"/>
+</kw>
+<arg>Umidade</arg>
+<status status="PASS" start="2026-05-18T09:54:21.518270" elapsed="4.827739"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:26.346631" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:26.346449" elapsed="1.051861"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:54:27.399107" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Luminosidade')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:54:27.398588" elapsed="0.000561"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:54:27.399342" elapsed="1.016387"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:28.415944" elapsed="1.011881"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:29.428426" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Luminosidade')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:29.428098" elapsed="1.075880"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:31.161834" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Luminosidade.png"&gt;&lt;img src="mapa_Luminosidade.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:54:30.504258" elapsed="0.657727"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:31.162214" elapsed="0.000614"/>
+</kw>
+<arg>Luminosidade</arg>
+<status status="PASS" start="2026-05-18T09:54:26.346228" elapsed="4.816732"/>
+</kw>
+<kw name="Clicar nas grandezas do mapa" owner="base_variables">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:31.163935" level="INFO">Clicking element 'id=outlined-select-currency'.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:31.163681" elapsed="1.051795"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-05-18T09:54:32.216262" level="INFO">${opcao} = xpath=//li[@role='option' and contains(., 'Vel. Vento')]</msg>
+<var>${opcao}</var>
+<arg>xpath=//li[@role='option' and contains(., '${quantitie_name}')]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-05-18T09:54:32.215753" elapsed="0.000550"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:54:32.216601" elapsed="1.015968"/>
+</kw>
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${opcao}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:33.232841" elapsed="1.012543"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:34.246030" level="INFO">Clicking element 'xpath=//li[@role='option' and contains(., 'Vel. Vento')]'.</msg>
+<arg>${opcao}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:34.245671" elapsed="1.077864"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:35.991786" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_Vel.%20Vento.png"&gt;&lt;img src="mapa_Vel.%20Vento.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_${quantitie_name}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:54:35.323821" elapsed="0.668132"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa alterado para: ${quantitie_name}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:35.992158" elapsed="0.000433"/>
+</kw>
+<arg>Vel. Vento</arg>
+<status status="PASS" start="2026-05-18T09:54:31.163332" elapsed="4.829348"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:54:35.993169" elapsed="2.577107"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:54:35.992967" elapsed="2.577487"/>
+</kw>
+<doc>Verificar que o mapa de calor está sendo apresentado corretamente</doc>
+<tag>Heatmap</tag>
+<status status="PASS" start="2026-05-18T09:53:45.428506" elapsed="53.142318"/>
+</test>
+<test id="s1-t8" name="Cenário 9: Ícone mapa funcional e ativação tela cheia" line="144">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:38.572303" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:54:38.572110" elapsed="2.868112"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:54:41.440539" elapsed="0.590227"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:54:42.031034" elapsed="0.000287"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:42.031722" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:42.031458" elapsed="1.598623"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:43.630686" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:54:44.666261" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:43.630353" elapsed="1.568361"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:45.199259" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:45.198961" elapsed="2.570121"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:54:47.769401" elapsed="0.000875"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:54:38.571868" elapsed="9.198558"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:54:57.771444" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:54:47.770925" elapsed="10.000662"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:54:57.772011" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:54:57.771763" elapsed="2.028573"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:54:59.800607" elapsed="0.506719"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:55:00.307598" elapsed="0.000568"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:54:47.770716" elapsed="12.537619"/>
+</kw>
+<kw name="Gerar evidência mapa" owner="base_variables">
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:01.414085" level="INFO">Current page contains text 'Precipitação'.</msg>
+<arg>Precipitação</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-18T09:55:00.308960" elapsed="1.105298"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:02.119374" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_padrao.png"&gt;&lt;img src="mapa_padrao.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_padrao.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:55:01.414482" elapsed="0.705007"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Screenshot Saved!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:55:02.119652" elapsed="0.000377"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:00.308651" elapsed="1.811451"/>
+</kw>
+<kw name="Clicar no ícone de exibição/ocultação do mapa" owner="base_variables">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${SHOW_MAP}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-18T09:55:02.120801" elapsed="1.119254"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:03.240756" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[1]/div[2]'.</msg>
+<arg>${SHOW_MAP}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:55:03.240368" elapsed="1.108143"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:05.940568" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-18T09:55:05.940738" level="FAIL">The element 'id=outlined-select-currency' should be visible, but it is not.</msg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-05-18T09:55:04.349168" elapsed="1.592465">The element 'id=outlined-select-currency' should be visible, but it is not.</status>
+</kw>
+<msg time="2026-05-18T09:55:05.941768" level="INFO">${map_visible} = False</msg>
+<var>${map_visible}</var>
+<arg>Element Should Be Visible</arg>
+<arg>${QUANTITIES_OPTIONS}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-18T09:55:04.348801" elapsed="1.592992"/>
+</kw>
+<if>
+<branch type="IF" condition="$map_visible">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa exibido!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:55:05.942256" elapsed="0.000028"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<arg>mapa_exibido.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="NOT RUN" start="2026-05-18T09:55:05.942374" elapsed="0.000022"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:55:05.941900" elapsed="0.000526"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>✅ Mapa foi ocultado!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:55:05.942535" elapsed="0.000412"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:06.549544" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="mapa_ocultado.png"&gt;&lt;img src="mapa_ocultado.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>mapa_ocultado.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:55:05.943143" elapsed="0.606546"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:05.942463" elapsed="0.607297"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:55:05.941872" elapsed="0.607930"/>
+</if>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>🏁 Validação de exibição concluída!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:55:06.549942" elapsed="0.000387"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:02.120490" elapsed="4.429923"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:55:06.550827" elapsed="2.574081"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:06.550604" elapsed="2.574468"/>
+</kw>
+<doc>Verificar funcionalidade do ícone de mapa e ativação da tela cheia</doc>
+<tag>Mapa</tag>
+<status status="PASS" start="2026-05-18T09:54:38.571375" elapsed="30.554055"/>
+</test>
+<test id="s1-t9" name="Cenário 10: Paginação" line="153">
+<kw name="Login Agrocenter C. Vale QAS" owner="base_variables">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:09.126790" level="INFO">Opening browser 'chrome' to base url 'https://qas-agrocenter.cvale.com.br/login'.</msg>
+<arg>${URL_CVALE_QAS}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-18T09:55:09.126570" elapsed="2.802227"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-18T09:55:11.929201" elapsed="0.620827"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-18T09:55:12.550369" elapsed="0.000387"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:12.551217" level="INFO">Typing text 'marcos.brito@eaware.io' into text field 'id=email'.</msg>
+<arg>${USER}</arg>
+<arg>marcos.brito@eaware.io</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:55:12.550892" elapsed="1.582105"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:14.133666" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-05-18T09:55:15.161689" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD}</arg>
+<arg>Pass.c135</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:55:14.133313" elapsed="1.561473"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:15.695339" level="INFO">Clicking button 'xpath=//*[@id="root"]/div[2]/aside/div[1]/div/form/button'.</msg>
+<arg>${BUTTON_LOGIN}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:55:15.695041" elapsed="2.569145"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${\n}User Online on QAS!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:55:18.264410" elapsed="0.000522"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:09.126336" elapsed="9.138726"/>
+</kw>
+<kw name="Acessar módulo climático C.Vale" owner="base_variables">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-18T09:55:28.266561" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-18T09:55:18.265791" elapsed="10.000930"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:28.267172" level="INFO">Clicking element 'xpath=//*[@id="root"]/div[2]/div[2]/div[1]/div/div[2]'.</msg>
+<arg>${AGROCLIMATE_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-18T09:55:28.266909" elapsed="2.316637"/>
+</kw>
+<kw name="Wait Until Location Contains" owner="SeleniumLibrary">
+<arg>home</arg>
+<doc>Waits until the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-05-18T09:55:30.583768" elapsed="0.532738"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>User acessed the Climate Module!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:55:31.116784" elapsed="0.000554"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:18.265445" elapsed="12.851983"/>
+</kw>
+<kw name="Clicar na paginação" owner="base_variables">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Element Should Be Enabled" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:32.301560" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2026-05-18T09:55:32.301756" level="FAIL">Element with locator 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/div[3]/button[2]' not found.</msg>
+<arg>${BTN_PAGINATION}</arg>
+<doc>Verifies that element identified by ``locator`` is enabled.</doc>
+<status status="FAIL" start="2026-05-18T09:55:31.118101" elapsed="1.201781">Element with locator 'xpath=//*[@id="root"]/div[2]/div/div/div/div/div[3]/div[2]/div[1]/div/div/td/div/div[3]/button[2]' not found.</status>
+</kw>
+<msg time="2026-05-18T09:55:32.320054" level="INFO">${tem_proxima} = False</msg>
+<var>${tem_proxima}</var>
+<arg>Element Should Be Enabled</arg>
+<arg>${BTN_PAGINATION}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-18T09:55:31.117889" elapsed="1.202194"/>
+</kw>
+<if>
+<branch type="IF" condition="${tem_proxima}">
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${BTN_PAGINATION}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-05-18T09:55:32.320394" elapsed="0.000039"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>➡️ Avançando para a próxima página...</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-05-18T09:55:32.320518" elapsed="0.000031"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="NOT RUN" start="2026-05-18T09:55:32.320624" elapsed="0.000020"/>
+</kw>
+<status status="NOT RUN" start="2026-05-18T09:55:32.320198" elapsed="0.000475"/>
+</branch>
+<branch type="ELSE">
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-05-18T09:55:32.981313" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="fim_paginacao.png"&gt;&lt;img src="fim_paginacao.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>fim_paginacao.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-05-18T09:55:32.320781" elapsed="0.660651"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>🛑 Fim da paginação: Não há mais registros.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-18T09:55:32.981600" elapsed="0.000449"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:32.320706" elapsed="0.661433"/>
+</branch>
+<status status="PASS" start="2026-05-18T09:55:32.320170" elapsed="0.662036"/>
+</if>
+<return>
+<value>${tem_proxima}</value>
+<status status="PASS" start="2026-05-18T09:55:32.982280" elapsed="0.000082"/>
+</return>
+<status status="PASS" start="2026-05-18T09:55:31.117689" elapsed="1.864853"/>
+</kw>
+<kw name="Ultimo passo" owner="base_variables">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-18T09:55:32.983193" elapsed="2.559592"/>
+</kw>
+<status status="PASS" start="2026-05-18T09:55:32.982873" elapsed="2.560079"/>
+</kw>
+<doc>Verificar funcionalidade da paginação na tela Home do módulo de Climática</doc>
+<tag>Paginação</tag>
+<status status="PASS" start="2026-05-18T09:55:09.125858" elapsed="26.417508"/>
+</test>
+<doc>Suites de Testes de Automação - Portal AgroCenter</doc>
+<meta name="Ambiente">QAs C.Vale</meta>
+<meta name="Empresa">E-Aware Technologies</meta>
+<meta name="Executado por">Marcos Sabino</meta>
+<status status="PASS" start="2026-05-18T09:45:56.356664" elapsed="579.187366"/>
+</suite>
+<statistics>
+<total>
+<stat pass="9" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Clean</stat>
+<stat pass="1" fail="0" skip="0">Consistência</stat>
+<stat pass="1" fail="0" skip="0">Favoritos</stat>
+<stat pass="1" fail="0" skip="0">Filtros</stat>
+<stat pass="1" fail="0" skip="0">Heatmap</stat>
+<stat pass="2" fail="0" skip="0">Mapa</stat>
+<stat pass="1" fail="0" skip="0">Paginação</stat>
+<stat pass="1" fail="0" skip="0">Positivo</stat>
+</tag>
+<suite>
+<stat name="42478-Tela-Home-Dashboards-Filtros Cvale Qas" id="s1" pass="9" fail="0" skip="0">42478-Tela-Home-Dashboards-Filtros Cvale Qas</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

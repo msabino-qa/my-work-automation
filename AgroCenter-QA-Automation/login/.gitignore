@@ -1,0 +1,5 @@
+.vercel
+.allure-report
+.results/log.html
+.results/output.html
+.results/report.html
