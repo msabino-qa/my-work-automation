@@ -42,3 +42,24 @@ QA-Automation/
 │       └── Worksession/
 │           ├── PRD/        # Relatórios isolados ambiente PRD
 │           └── HOM/       # Relatórios isolados ambiente HOM
+
+⚙️ Como Executar os Testes Localmente
+Pré-requisitos
+Certifique-se de ter o Python e o Robot Framework instalados no seu ambiente.
+
+1. Clonar o Repositório
+
+Bash
+- git clone git@github-novo:msabino-qa/my-work-automation.git
+- cd my-work-automation/suits
+
+2. Executar uma Suíte de Testes Específica
+Para rodar os testes gerando os resultados estruturados para a pasta pública:
+Bash
+py -m robot -d ./public/42478/eaware_qas "42478/42478-tela-home-dashboards-filtros_eaware_qa
+
+3 - Mesclar Relatórios de Execuções Diferentes (rebot)
+Caso tenha rodado cenários avulsos e queira juntar os logs para manter o histórico unificado:
+
+Bash
+py -m robot.rebot -d ./public/42478/eaware_qas ./public/42478/eaware_qas/output.xml ./publi
